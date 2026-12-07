@@ -1,0 +1,141 @@
+.finale-section {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(5rem, 10vw, 8.5rem) 0 clamp(4rem, 7vw, 6rem);
+  background:
+    radial-gradient(circle at 50% 35%, rgba(230, 143, 165, 0.35), transparent 55%),
+    radial-gradient(circle at 50% 80%, rgba(207, 165, 91, 0.25), transparent 55%),
+    linear-gradient(180deg, rgba(251, 230, 237, 0.3) 0%, #4d1020 38%, #280610 100%);
+  color: var(--text-on-dark);
+  text-align: center;
+  z-index: 2;
+}
+
+.finale-glow-center {
+  position: absolute;
+  width: 440px;
+  height: 440px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(243, 225, 184, 0.2), transparent 68%);
+  filter: blur(42px);
+  pointer-events: none;
+}
+
+.finale-petals {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.finale-petal-dot {
+  position: absolute;
+  top: -20px;
+  width: 12px;
+  height: 15px;
+  border-radius: 70% 30% 60% 40%;
+  background: rgba(244, 205, 217, 0.55);
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .finale-petal-dot {
+    animation: finalePetalDrift linear infinite;
+  }
+}
+
+@keyframes finalePetalDrift {
+  0% {
+    transform: translate3d(0, -10px, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.65;
+  }
+  85% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(40px, 520px, 0) rotate(280deg);
+    opacity: 0;
+  }
+}
+
+.finale-card {
+  position: relative;
+  z-index: 2;
+  max-width: 740px;
+  margin-inline: auto;
+  padding: clamp(2.5rem, 6vw, 4.2rem) clamp(1.4rem, 4vw, 3rem);
+  border-radius: var(--radius-lg);
+  background: rgba(45, 7, 18, 0.45);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(243, 225, 184, 0.34);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.4);
+}
+
+.finale-heart-wrap {
+  display: inline-grid;
+  place-items: center;
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  background: radial-gradient(circle, rgba(230, 143, 165, 0.25), transparent 72%);
+  color: #f6b2c4;
+}
+
+.finale-heading {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.2;
+  color: #fff8f3;
+}
+
+.finale-heading span {
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 6vw, 4.2rem);
+  color: var(--color-gold-light);
+}
+
+.finale-signature {
+  margin: 1.8rem 0 0.4rem;
+  font-family: var(--font-handwritten);
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  color: var(--color-blush-deep);
+}
+
+.finale-dedication {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 244, 236, 0.72);
+}
+
+.finale-top-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2.2rem;
+  padding: 0.75rem 1.45rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(243, 225, 184, 0.45);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-gold-light);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.finale-top-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+}

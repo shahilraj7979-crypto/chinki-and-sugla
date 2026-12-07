@@ -1,0 +1,56 @@
+/* ==========================================================================
+   ROMANTIC LUXURY DESIGN SYSTEM — THEME TOKENS
+   Palette: Blush Pink, Champagne Gold, Cream White, Soft Rose, Deep Burgundy
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --color-cream: #fffdf9;
+  --color-cream-warm: #fcf5ee;
+  --color-blush: #fbe6ed;
+  --color-blush-deep: #f4cdd9;
+  --color-rose-soft: #e68fa5;
+  --color-rose: #c95b78;
+  --color-burgundy: #581223;
+  --color-burgundy-dark: #370915;
+  --color-burgundy-ink: #2c0a13;
+
+  /* Champagne Gold */
+  --color-gold-light: #f3e1b8;
+  --color-gold: #cfa55b;
+  --color-gold-deep: #a97e37;
+
+  /* Semantic Surfaces & Text */
+  --surface-glass: rgba(255, 253, 249, 0.72);
+  --surface-glass-strong: rgba(255, 251, 246, 0.88);
+  --surface-burgundy-glass: rgba(55, 9, 21, 0.78);
+  --border-gold: rgba(207, 165, 91, 0.35);
+  --border-rose: rgba(201, 91, 120, 0.24);
+
+  --text-primary: #34111b;
+  --text-secondary: #683b47;
+  --text-muted: #8d636e;
+  --text-on-dark: #fff9f4;
+  --text-on-dark-muted: rgba(255, 244, 236, 0.78);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-script: 'Great Vibes', 'Dancing Script', cursive;
+  --font-handwritten: 'Dancing Script', 'Cormorant Garamond', cursive;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Shadows & Glows */
+  --shadow-soft: 0 14px 40px -12px rgba(88, 18, 35, 0.14);
+  --shadow-card: 0 22px 55px -16px rgba(55, 9, 21, 0.18);
+  --shadow-gold-glow: 0 0 36px rgba(207, 165, 91, 0.32);
+  --shadow-rose-glow: 0 0 42px rgba(230, 143, 165, 0.45);
+
+  /* Radii & Spacing */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  --section-pad-y: clamp(4.5rem, 8vw, 7.5rem);
+  --container-max: 1140px;
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf6ee"/>
+      <stop offset="55%" stop-color="#f8dce5"/>
+      <stop offset="100%" stop-color="#e8b8c8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#fff5df" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#fff5df" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <circle cx="400" cy="260" r="195" fill="url(#glow)"/>
+
+  <!-- Left Smartphone (Chinki) -->
+  <rect x="200" y="150" width="128" height="240" rx="24" fill="#fffdf9" stroke="#cfa55b" stroke-width="2.5"/>
+  <rect x="212" y="174" width="104" height="192" rx="14" fill="#fbe6ed"/>
+  <rect x="246" y="159" width="36" height="5" rx="2.5" fill="#cfa55b" opacity="0.6"/>
+  <circle cx="264" cy="248" r="24" fill="#fffdf9" stroke="#cfa55b" stroke-width="1.5"/>
+  <path d="M254 240 C254 238 256 237 258 238 L262 241 C263 242 263 244 261 246 C263 250 266 253 270 255 C272 253 274 253 275 254 L278 258 C279 260 278 262 276 262 C267 263 253 249 254 240 Z" fill="#c95b78"/>
+  <rect x="234" y="288" width="60" height="8" rx="4" fill="#cfa55b" opacity="0.45"/>
+  <circle cx="264" cy="332" r="14" fill="#581223"/>
+  <path d="M264 338 C260 335 256 331 256 327 C256 324 258 322 260.5 322 C262 322 263.2 323 264 324.2 C264.8 323 266 322 267.5 322 C270 322 272 324 272 327 C272 331 268 335 264 338 Z" fill="#f3e1b8"/>
+
+  <!-- Right Smartphone (Sugla) -->
+  <rect x="472" y="150" width="128" height="240" rx="24" fill="#fffdf9" stroke="#cfa55b" stroke-width="2.5"/>
+  <rect x="484" y="174" width="104" height="192" rx="14" fill="#fbe6ed"/>
+  <rect x="518" y="159" width="36" height="5" rx="2.5" fill="#cfa55b" opacity="0.6"/>
+  <circle cx="536" cy="248" r="24" fill="#fffdf9" stroke="#cfa55b" stroke-width="1.5"/>
+  <path d="M526 240 C526 238 528 237 530 238 L534 241 C535 242 535 244 533 246 C535 250 538 253 542 255 C544 253 546 253 547 254 L550 258 C551 260 550 262 548 262 C539 263 525 249 526 240 Z" fill="#c95b78"/>
+  <rect x="506" y="288" width="60" height="8" rx="4" fill="#cfa55b" opacity="0.45"/>
+  <circle cx="536" cy="332" r="14" fill="#581223"/>
+  <path d="M536 338 C532 335 528 331 528 327 C528 324 530 322 532.5 322 C534 322 535.2 323 536 324.2 C536.8 323 538 322 539.5 322 C542 322 544 324 544 327 C544 331 540 335 536 338 Z" fill="#f3e1b8"/>
+
+  <!-- Golden Soundwave Connection & Heart -->
+  <path d="M336 255 Q368 228 400 255 T464 255" stroke="#cfa55b" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <path d="M336 276 Q368 302 400 276 T464 276" stroke="#c95b78" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="400" cy="210" r="28" fill="#fffdf9" stroke="#cfa55b" stroke-width="1.8"/>
+  <path d="M400 223 C393 217 383 209 383 199 C383 193 388 189 393 189 C397 189 399 191 400 194 C401 191 403 189 407 189 C412 189 417 193 417 199 C417 209 407 217 400 223 Z" fill="#c95b78"/>
+
+  <!-- Floating sparkles -->
+  <circle cx="155" cy="140" r="10" fill="#f3e1b8" opacity="0.65"/>
+  <circle cx="645" cy="135" r="14" fill="#f6d1dc" opacity="0.75"/>
+  <circle cx="400" cy="115" r="5" fill="#cfa55b" opacity="0.7"/>
+</svg>
